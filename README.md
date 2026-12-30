@@ -188,3 +188,7 @@ CORELOGIC_API_KEY=        # optional — skip for demo
 4. Open the chatbot — ask *"Tell me about Roberts Road"*
 5. Show the review queue — 3 properties needing analyst attention
 6. Say: *"65% faster valuation. 7 sources unified. 10+ data points cross-validated automatically."*
+
+## Offline evaluation
+
+See [the offline agent and vision evaluation harness](evaluation/README.md) for exact-match, tool-use, paired latency, and leakage-checked CV metrics using authorized prediction exports. No new production performance is claimed.
